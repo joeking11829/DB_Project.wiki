@@ -1,1 +1,0 @@
-Default root, password 1-6
