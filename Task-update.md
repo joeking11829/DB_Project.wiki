@@ -1,6 +1,11 @@
 Already can add data simply
 Next is 
-* create more data for demo
-* How to delete row
-* How to update row
-* Redefine table and schema for this project.
+* How to read data: %99
+* create more data for demo: 0%
+* How to delete row: 20%
+* How to update row: 70%
+* Redefine table and schema for this project: 0%
+* Survey all query string for this project: 0%
+
+
+
