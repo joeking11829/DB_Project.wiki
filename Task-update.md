@@ -6,6 +6,7 @@ Next is
 * How to update row: 70%
 * Redefine table and schema for this project: 0%
 * Survey all query string for this project: 0%
+* Is it possible UPDATE multi tables on this project...
 
 
 
