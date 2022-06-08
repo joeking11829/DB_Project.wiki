@@ -5,8 +5,5 @@ Next is
 * How to delete row: 20% - Peter
 * How to update row: 70% - Peter
 * Redefine table and schema for this project: 0%
-* Survey all query string for this project: 0%
+* Survey all query string for this project: 0% , Join 課表+老師的語法
 * Is it possible UPDATE multi tables on this project...
-
-
-
