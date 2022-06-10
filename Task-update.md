@@ -7,3 +7,8 @@ Next is
 * Redefine table and schema for this project: 0%
 * Survey all query string for this project: 0% , Join 課表+老師的語法
 * Is it possible UPDATE multi tables on this project...
+
+220611
+ 
+* foreign key(FK) update/read/delet working(only support one foreign key 90%
+* New row if involved FK - 
