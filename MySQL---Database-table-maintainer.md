@@ -24,6 +24,8 @@ How to add foreign key
 
 mysql>
 mysql> SELECT Course.*,Teacher.tName FROM `Course` JOIN Teacher ON Teacher.tId = Course.tId;
+
+
 +-----+-----+--------------+----------------+---------------------+------+-----+------------+
 | cId | tId | cName        | cDesc          | dateTime            | unit | max | tName      |
 +-----+-----+--------------+----------------+---------------------+------+-----+------------+
@@ -32,4 +34,3 @@ mysql> SELECT Course.*,Teacher.tName FROM `Course` JOIN Teacher ON Teacher.tId =
 |   5 |   0 | 我愛紅娘     | 紅娘愛我       | 2022-06-16 00:00:00 |    4 |  25 | 葉問       |
 |   6 |   6 | 五燈獎       | 三顆星         | 2022-06-16 00:00:00 |    4 |  25 | 大灰狼2    |
 +-----+-----+--------------+----------------+---------------------+------+-----+------------+
-++++
