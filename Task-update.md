@@ -11,4 +11,5 @@ Next is
 220611
  
 * foreign key(FK) update/read/delet working(only support one foreign key 90%
-* New row if involved FK - 
+* New row if involved FK - 0%
+* New table for 選課系統
