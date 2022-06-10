@@ -14,3 +14,8 @@ To import
 
     mysql -u root -p Course < Course.sql
 
+
+
+How to add foreign key
+
+https://www.youtube.com/watch?v=7HTAX0dfJqg
