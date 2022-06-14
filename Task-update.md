@@ -13,3 +13,7 @@ Next is
 * foreign key(FK) update/read/delet working(only support one foreign key 90%
 * New row if involved FK - 0%
 * New table for 選課系統
+
+220615
+
+* Remove Room.tId???
